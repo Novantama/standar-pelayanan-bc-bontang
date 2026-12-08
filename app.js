@@ -474,7 +474,6 @@
     const isUnggulan = s.status_code === "unggulan";
     const sd = s.service_delivery;
     const km = s.komparasi;
-    const channelsHtml = s.kanal.map((k) => `<span class="channel-chip">${escapeHtml(k)}</span>`).join("");
 
     return `
       <tr class="expand-row" data-expand-for="${s.no}">
@@ -507,12 +506,8 @@
             </div>
 
             <div class="expand-footer">
-              <div class="expand-channels">
-                <span class="meta-pill">${escapeHtml(s.unit)}</span>
-                ${channelsHtml}
-              </div>
               <div class="dialog-action-group">
-                <button type="button" class="btn btn-secondary btn-sm" data-open-service="${s.no}">Buka 14 Komponen &amp; Cetak</button>
+                <button type="button" class="btn btn-secondary btn-sm" data-open-service="${s.no}">Buka 14 Komponen</button>
                 <button type="button" class="btn btn-primary btn-sm" data-feedback-for="${s.no}">Beri Masukan untuk Layanan Ini</button>
               </div>
             </div>
@@ -1266,7 +1261,6 @@
     $("#btn-next-service").addEventListener("click", () => {
       if (state.activeServiceNo < DATA.services.length) openServiceDetail(state.activeServiceNo + 1);
     });
-    $("#btn-print-service").addEventListener("click", () => window.print());
     $("#btn-copy-service").addEventListener("click", () => {
       const s = DATA.services.find((x) => x.no === state.activeServiceNo);
       if (!s) return;
