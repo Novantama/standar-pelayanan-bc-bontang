@@ -1309,6 +1309,21 @@ dialog::backdrop {
   background: var(--bg-elevated);
   border: 1px solid var(--border-subtle);
   color: var(--text-secondary);
+  white-space: nowrap;
+  max-inline-size: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dialog-submeta {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin-block-start: 0.28rem;
+}
+
+.inline-unggulan-tag {
+  color: var(--gold-text);
+  font-weight: 700;
 }
 
 .dialog-title {
@@ -1741,17 +1756,24 @@ dialog::backdrop {
   .hero-subtitle {
     font-size: 0.83rem;
   }
+  /* Single-row horizontal swipeable Hero Metrics Strip */
   .hero-metrics-strip {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
     gap: 0.45rem;
+    padding-block-end: 2px;
+  }
+  .hero-metrics-strip::-webkit-scrollbar {
+    display: none;
   }
   .metric-chip {
-    justify-content: center;
-    text-align: center;
-    border-radius: var(--radius-md);
-    padding: 0.45rem 0.55rem;
-    font-size: 0.75rem;
+    flex: none;
+    white-space: nowrap;
+    border-radius: 999px;
+    padding: 0.38rem 0.72rem;
+    font-size: 0.76rem;
   }
 
   /* Prevent iOS Safari auto-zoom on form focus & enlarge touch targets */
@@ -1844,8 +1866,16 @@ dialog::backdrop {
     align-self: center;
   }
   .service-row td:nth-child(4) .td-sla-wrap {
-    align-items: flex-end;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
     text-align: end;
+  }
+  .service-row td:nth-child(4) .sla-main-text {
+    white-space: nowrap;
+  }
+  .service-row td:nth-child(4) .status-pill {
+    display: none;
   }
   .service-row td:nth-child(2) {
     grid-area: title;
@@ -1936,12 +1966,13 @@ dialog::backdrop {
     gap: 0.5rem;
   }
   .dialog-action-group {
-    display: flex;
+    display: grid;
+    grid-template-columns: auto 1fr;
     gap: 0.5rem;
   }
   .dialog-action-group .btn {
-    flex: 1;
-    min-block-size: 42px;
+    min-block-size: 40px;
+    white-space: nowrap;
   }
   #btn-print-service {
     display: none;

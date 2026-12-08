@@ -593,7 +593,7 @@
             </th>
             <td>
               <div class="td-title">${escapeHtml(s.nama)}</div>
-              <div class="td-sub">${escapeHtml(s.kategori)} · ${escapeHtml(s.unit_short)}</div>
+              <div class="td-sub">${s.status_code === "unggulan" ? `<span class="inline-unggulan-tag">★ Unggulan</span> · ` : ""}${escapeHtml(s.kategori)} · ${escapeHtml(s.unit_short)}</div>
             </td>
             <td class="hide-mobile-col">${escapeHtml(s.unit_short)}</td>
             <td>
@@ -662,9 +662,12 @@
 
     $("#detail-code").textContent = service.kode;
     $("#detail-status").outerHTML = `<span id="detail-status">${statusBadgeHtml(service)}</span>`;
-    $("#detail-unit").textContent = service.unit;
-    $("#detail-category").textContent = service.kategori;
     $("#detail-title").textContent = service.nama;
+    const submetaEl = $("#detail-submeta");
+    if (submetaEl) {
+      submetaEl.textContent = `${service.unit_short} · ${service.kategori}`;
+      submetaEl.title = `${service.unit} — ${service.kategori}`;
+    }
 
     const sd = service.service_delivery;
     const mfg = service.manufacturing;
@@ -686,11 +689,11 @@
     $("#detail-body").innerHTML = `
       <section class="sla-compare-panel" aria-label="Ringkasan norma waktu dan alur layanan">
         <div class="sla-col sla-col-bontang">
-          <div class="sla-col-label">Norma Waktu Penyelesaian (KPPBC TMP C Bontang)</div>
+          <div class="sla-col-label">Norma Waktu Layanan</div>
           <div class="sla-col-text">${formatStructuredText(km.waktu_bontang_clean || km.waktu_bontang)}</div>
         </div>
         <div class="sla-col">
-          <div class="sla-col-label">Biaya &amp; Klasifikasi Layanan</div>
+          <div class="sla-col-label">Biaya &amp; Klasifikasi</div>
           <div class="sla-col-text"><strong>Rp 0 (Tidak dipungut biaya pelayanan)</strong><br>${escapeHtml(service.status_public)} · ${escapeHtml(km.sumber_kep)}</div>
         </div>
         <div class="sla-flow-meta">
