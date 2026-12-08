@@ -268,7 +268,7 @@ window.SP_DATA = {
       "klaster_id": "perizinan",
       "klaster_label": "Perizinan & Fasilitas",
       "status_percepatan": "Lebih Cepat dari SP Pusat",
-      "status_public": "Standar Layanan Unggulan",
+      "status_public": "Standar Pelayanan Unggulan",
       "status_code": "unggulan",
       "sla_short": "8 jam kerja",
       "kanal": [
@@ -416,7 +416,7 @@ window.SP_DATA = {
       "klaster_id": "perizinan",
       "klaster_label": "Perizinan & Fasilitas",
       "status_percepatan": "Layanan Lokal KPPBC TMP C Bontang",
-      "status_public": "Standar Layanan Unggulan",
+      "status_public": "Standar Pelayanan Unggulan",
       "status_code": "unggulan",
       "sla_short": "3 hari kerja",
       "kanal": [
@@ -465,7 +465,7 @@ window.SP_DATA = {
       "klaster_id": "perizinan",
       "klaster_label": "Perizinan & Fasilitas",
       "status_percepatan": "Lebih Cepat dari SP Pusat",
-      "status_public": "Standar Layanan Unggulan",
+      "status_public": "Standar Pelayanan Unggulan",
       "status_code": "unggulan",
       "sla_short": "1 hari kerja",
       "kanal": [
@@ -657,7 +657,7 @@ window.SP_DATA = {
       "klaster_id": "perizinan",
       "klaster_label": "Perizinan & Fasilitas",
       "status_percepatan": "Lebih Cepat dari SP Pusat (Jalur Merah)",
-      "status_public": "Standar Layanan Unggulan",
+      "status_public": "Standar Pelayanan Unggulan",
       "status_code": "unggulan",
       "sla_short": "3 jam (H) / 1 hari (K/M)",
       "kanal": [
@@ -801,7 +801,7 @@ window.SP_DATA = {
       "klaster_id": "perizinan",
       "klaster_label": "Perizinan & Fasilitas",
       "status_percepatan": "Lebih Cepat dari SP Pusat",
-      "status_public": "Standar Layanan Unggulan",
+      "status_public": "Standar Pelayanan Unggulan",
       "status_code": "unggulan",
       "sla_short": "2 hari kerja",
       "kanal": [
@@ -1185,7 +1185,7 @@ window.SP_DATA = {
       "klaster_id": "impor",
       "klaster_label": "Impor",
       "status_percepatan": "Lebih Cepat dari SP Pusat",
-      "status_public": "Standar Layanan Unggulan",
+      "status_public": "Standar Pelayanan Unggulan",
       "status_code": "unggulan",
       "sla_short": "2 hari kerja",
       "kanal": [
@@ -1330,7 +1330,7 @@ window.SP_DATA = {
       "klaster_id": "impor",
       "klaster_label": "Impor",
       "status_percepatan": "Lebih Cepat dari SP Pusat",
-      "status_public": "Standar Layanan Unggulan",
+      "status_public": "Standar Pelayanan Unggulan",
       "status_code": "unggulan",
       "sla_short": "90 menit",
       "kanal": [
@@ -1673,7 +1673,7 @@ window.SP_DATA = {
       "klaster_id": "ekspor",
       "klaster_label": "Ekspor",
       "status_percepatan": "Lebih Cepat dari SP Pusat",
-      "status_public": "Standar Layanan Unggulan",
+      "status_public": "Standar Pelayanan Unggulan",
       "status_code": "unggulan",
       "sla_short": "1 hari kerja",
       "kanal": [
@@ -1818,7 +1818,7 @@ window.SP_DATA = {
       "klaster_id": "ekspor",
       "klaster_label": "Ekspor",
       "status_percepatan": "Lebih Cepat dari SP Pusat",
-      "status_public": "Standar Layanan Unggulan",
+      "status_public": "Standar Pelayanan Unggulan",
       "status_code": "unggulan",
       "sla_short": "1 hari kerja",
       "kanal": [
@@ -1866,7 +1866,7 @@ window.SP_DATA = {
       "klaster_id": "ekspor",
       "klaster_label": "Ekspor",
       "status_percepatan": "Lebih Cepat dari SP Pusat",
-      "status_public": "Standar Layanan Unggulan",
+      "status_public": "Standar Pelayanan Unggulan",
       "status_code": "unggulan",
       "sla_short": "2 hari kerja",
       "kanal": [
@@ -2732,7 +2732,7 @@ window.SP_DATA = {
       "klaster_id": "pengawasan",
       "klaster_label": "Pengawasan",
       "status_percepatan": "Layanan Lokal KPPBC TMP C Bontang",
-      "status_public": "Standar Layanan Unggulan",
+      "status_public": "Standar Pelayanan Unggulan",
       "status_code": "unggulan",
       "sla_short": "30 menit",
       "kanal": [
@@ -2782,7 +2782,7 @@ window.SP_DATA = {
       "klaster_id": "pengawasan",
       "klaster_label": "Pengawasan",
       "status_percepatan": "Lebih Cepat dari SP Pusat",
-      "status_public": "Standar Layanan Unggulan",
+      "status_public": "Standar Pelayanan Unggulan",
       "status_code": "unggulan",
       "sla_short": "15 menit",
       "kanal": [
