@@ -329,7 +329,7 @@
     if (params.get("status")) state.status = params.get("status");
     if (params.get("q")) state.q = params.get("q");
     const svc = parseInt(params.get("service") || "", 10);
-    if (svc >= 1 && svc <= 60) state.activeServiceNo = svc;
+    if (svc >= 1 && svc <= DATA.services.length) state.activeServiceNo = svc;
   }
 
   /* ------------------------------------------------------------------------

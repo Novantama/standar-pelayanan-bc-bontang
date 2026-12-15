@@ -13,26 +13,27 @@ window.SP_DATA = {
     "whatsapp": "0851-8851-3365",
     "whatsapp_label": "0851-8851-3365 (Lapor Pak BC)",
     "email": "kibcbontang@gmail.com",
-    "total_layanan": 60
+    "total_layanan": 62
   },
   "stats": {
-    "total": 60,
+    "total": 62,
     "unggulan_total": 12,
-    "reguler_total": 48,
-    "bebas_biaya_total": 60,
+    "reguler_total": 50,
+    "bebas_biaya_total": 62,
     "unit_counts": {
-      "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis": 32,
+      "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis": 34,
       "Seksi Perbendaharaan": 20,
       "Seksi Penindakan dan Penyidikan": 2,
       "Seksi Kepatuhan Internal dan Penyuluhan": 6
     },
     "status_counts": {
-      "Sesuai SP Pusat DJBC": 48,
+      "Sesuai SP Pusat DJBC": 50,
       "Lebih Cepat dari SP Pusat": 9,
       "Layanan Lokal KPPBC TMP C Bontang": 2,
       "Lebih Cepat dari SP Pusat (Jalur Merah)": 1
     },
     "category_counts": {
+      "Kawasan Pabean dan TPS": 2,
       "Pembongkaran dan Penimbunan": 2,
       "Impor Sementara": 3,
       "Pengelolaan Fasilitas Penangguhan (TPB)": 9,
@@ -54,43 +55,43 @@ window.SP_DATA = {
     {
       "id": "perizinan",
       "label": "Perizinan & Fasilitas",
-      "range": "#01–#14",
-      "count": 14
+      "range": "#01–#16",
+      "count": 16
     },
     {
       "id": "impor",
       "label": "Impor",
-      "range": "#15–#28",
+      "range": "#17–#30",
       "count": 14
     },
     {
       "id": "ekspor",
       "label": "Ekspor",
-      "range": "#29–#38",
+      "range": "#31–#40",
       "count": 10
     },
     {
       "id": "cukai",
       "label": "Cukai",
-      "range": "#39–#42",
+      "range": "#41–#44",
       "count": 4
     },
     {
       "id": "perbendaharaan",
       "label": "Perbendaharaan",
-      "range": "#43–#52",
+      "range": "#45–#54",
       "count": 10
     },
     {
       "id": "pengawasan",
       "label": "Pengawasan",
-      "range": "#53–#54",
+      "range": "#55–#56",
       "count": 2
     },
     {
       "id": "informasi",
       "label": "Informasi, Penyuluhan & Pengaduan",
-      "range": "#55–#60",
+      "range": "#57–#62",
       "count": 6
     }
   ],
@@ -98,7 +99,7 @@ window.SP_DATA = {
     {
       "name": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
       "short": "Seksi PKCDT",
-      "count": 32
+      "count": 34
     },
     {
       "name": "Seksi Perbendaharaan",
@@ -119,6 +120,7 @@ window.SP_DATA = {
   "categories": [
     "Barang Kiriman dan Barang Pribadi Penumpang & ASP",
     "Impor Sementara",
+    "Kawasan Pabean dan TPS",
     "Layanan Informasi",
     "Layanan Pengaduan",
     "Pemberitahuan Pabean Ekspor",
@@ -211,6 +213,106 @@ window.SP_DATA = {
     {
       "no": 1,
       "kode": "#01",
+      "nama": "Pelayanan Permohonan Izin Kawasan Pabean dan/atau TPS",
+      "kategori": "Kawasan Pabean dan TPS",
+      "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
+      "unit_short": "Seksi PKCDT",
+      "klaster_id": "perizinan",
+      "klaster_label": "Perizinan & Fasilitas",
+      "status_percepatan": "Sesuai SP Pusat DJBC",
+      "status_public": "Standar Pelayanan",
+      "status_code": "reguler",
+      "sla_short": "5 hari kerja",
+      "kanal": [
+        "Aplikasi SMILE",
+        "CEISA / SKP",
+        "ExCIS",
+        "Loket Pelayanan"
+      ],
+      "bebas_biaya": true,
+      "ada_pungutan_negara": true,
+      "komparasi": {
+        "waktu_djbc": "Paling lama 5 (lima) hari kerja pada KPPBC terhitung sejak permohonan diterima secara lengkap sampai dengan penerusan berkas permohonan, Berita Acara Pemeriksaan Lokasi, dan Rekomendasi kepada Kepala Kantor Wilayah (penetapan KMK/Surat Penolakan oleh Kanwil paling lama 4 (empat) hari kerja sejak Naskah Dinas Penerusan diterima lengkap; keseluruhan paling lama 10 (sepuluh) hari kerja sesuai PMK 109/PMK.04/2020).",
+        "waktu_bontang": "Paling lama 5 (lima) hari kerja pada KPPBC TMP C Bontang terhitung sejak permohonan diterima secara lengkap sampai dengan penerusan berkas permohonan, Berita Acara Pemeriksaan Lokasi, dan Rekomendasi Kepala KPPBC TMP C Bontang kepada Kepala Kantor Wilayah DJBC Kalimantan Bagian Timur.",
+        "waktu_bontang_clean": "Paling lama 5 (lima) hari kerja pada KPPBC TMP C Bontang terhitung sejak permohonan diterima secara lengkap sampai dengan penerusan berkas permohonan, Berita Acara Pemeriksaan Lokasi, dan Rekomendasi Kepala KPPBC TMP C Bontang kepada Kepala Kantor Wilayah DJBC Kalimantan Bagian Timur.",
+        "sumber_kep": "KEP-117/BC/2025, PMK 109/PMK.04/2020 & PER-10/BC/2020",
+        "waktu_mulai": "Permohonan diterima secara lengkap",
+        "waktu_selesai": "Surat Penerusan Permohonan dan Rekomendasi Kepala KPPBC TMP C Bontang beserta Berita Acara Pemeriksaan Lokasi (BAPL) kepada Kepala Kanwil DJBC Kaltim (untuk penetapan KMK/Surat Penolakan); atau Surat Pengembalian/Pemberitahuan Kelengkapan",
+        "sumber_ekstraksi": "KEP-117/BC/2025, PMK 109/PMK.04/2020 & PER-10/BC/2020",
+        "catatan_crosscheck": "Penambahan layanan baru #01 selaras Lampiran I & Lampiran II (alur KPPBC TMP C Bontang ke Kanwil DJBC Kaltim, tanpa referensi KPU)."
+      },
+      "service_delivery": {
+        "persyaratan": "1. Pemohon mengajukan surat permohonan penetapan sebagai Kawasan Pabean dan/atau Tempat Penimbunan Sementara (TPS) kepada Kepala Kantor Wilayah DJBC Kalimantan Bagian Timur melalui Kepala KPPBC TMP C Bontang secara elektronik melalui Sistem Komputer Pelayanan (SKP)/Portal Pengguna Jasa DJBC, atau secara tertulis (hardcopy) melalui loket pelayanan KPPBC TMP C Bontang/aplikasi SMILE apabila SKP mengalami gangguan.\n2. Untuk permohonan penetapan sebagai Kawasan Pabean (pengelola badan usaha), dilampiri dokumen pendukung meliputi:\na. Salinan akta pendirian perusahaan sebagai badan hukum;\nb. Surat izin usaha dari instansi terkait;\nc. Bukti penetapan sebagai pelabuhan laut atau bandar udara, dalam hal kawasan berada di pelabuhan laut atau bandar udara;\nd. Bukti status kepemilikan dan/atau penguasaan kawasan;\ne. Rekomendasi dari penyelenggara pelabuhan laut atau penyelenggara bandar udara, dalam hal kawasan berada di pelabuhan laut atau bandar udara (kecuali untuk terminal khusus);\nf. Keterangan tertulis dari penyelenggara pelabuhan laut atau penyelenggara bandar udara, dalam hal kawasan merupakan kawasan penunjang pelabuhan laut atau bandar udara;\ng. Bukti pengukuhan sebagai Pengusaha Kena Pajak (PKP); dan\nh. Gambar denah lokasi dengan batas-batas yang jelas serta tata ruang yang meliputi pintu masuk/pintu keluar dan tempat pembongkaran/pemuatan barang.\n3. Untuk permohonan penetapan sebagai Tempat Penimbunan Sementara (TPS), memuat identitas penanggung jawab, profil badan usaha, dan lokasi tempat penimbunan, serta dilampiri dokumen pendukung meliputi:\na. Salinan akta pendirian perusahaan sebagai badan hukum;\nb. Surat izin usaha di bidang penimbunan/pergudangan atau izin usaha terkait dari instansi berwenang;\nc. Bukti kepemilikan atau penguasaan atas tempat, bangunan, atau lapangan penimbunan untuk jangka waktu paling singkat 2 (dua) tahun;\nd. Rekomendasi dari penyelenggara pelabuhan laut, penyelenggara bandar udara, atau pengelola Kawasan Pabean (apabila pengusaha TPS bukan merupakan pengelola Kawasan Pabean);\ne. Bukti pengukuhan sebagai Pengusaha Kena Pajak (PKP);\nf. Gambar denah lokasi, tata ruang (layout), batas-batas tempat penimbunan, serta pintu masuk dan pintu keluar;\ng. Daftar peralatan dan fasilitas penunjang yang dimiliki (termasuk kesiapan ruang kerja Pejabat Bea dan Cukai, CCTV, dan sistem informasi penimbunan/TPS Online) serta surat pernyataan kesanggupan menyediakannya;\nh. Surat pernyataan kesanggupan melunasi Bea Masuk, Cukai, sanksi administrasi berupa denda, dan/atau Pajak Dalam Rangka Impor (PDRI) yang terutang atas barang yang ditimbun; dan\ni. Hasil peneraan tangki penimbunan dan daftar alat ukur beserta hasil peneraan dari instansi berwenang (atau surat pernyataan kesanggupan menyediakan alat ukur), khusus dalam hal tempat penimbunan berupa tangki penimbunan.",
+        "prosedur": "1. Pemohon menyampaikan permohonan penetapan sebagai Kawasan Pabean dan/atau TPS beserta dokumen pendukung secara elektronik melalui SKP/Portal Pengguna Jasa DJBC, atau secara tertulis (hardcopy) melalui loket pelayanan KPPBC TMP C Bontang/aplikasi SMILE apabila SKP mengalami gangguan.\n2. SKP atau petugas loket menerima permohonan dan memeriksa kelengkapan dokumen:\na. Apabila dokumen dinyatakan lengkap dan benar, diterbitkan tanda terima permohonan kemudian diteruskan kepada Kepala KPPBC TMP C Bontang/Pejabat Bea dan Cukai yang ditunjuk.\nb. Apabila dokumen tidak lengkap atau tidak sesuai, permohonan dikembalikan kepada pemohon untuk dilengkapi.\n3. Pejabat Bea dan Cukai yang ditunjuk melakukan penelitian administrasi atas berkas permohonan dan dokumen pendukung yang diajukan.\n4. Kepala KPPBC TMP C Bontang menerbitkan Surat Tugas Pemeriksaan Lokasi kepada Tim Pemeriksa untuk melaksanakan pemeriksaan lapangan terhadap lokasi, batas-batas, tata ruang, pintu keluar/masuk, serta kesiapan sarana dan prasarana pengawasan.\n5. Tim Pemeriksa melaksanakan pemeriksaan lapangan dan menuangkan hasilnya ke dalam Berita Acara Pemeriksaan Lokasi (BAPL) yang ditandatangani oleh Tim Pemeriksa dan pemohon.\n6. Berdasarkan hasil penelitian administrasi dan Berita Acara Pemeriksaan Lokasi, Kepala KPPBC TMP C Bontang menerbitkan Surat Penerusan Permohonan dan Rekomendasi (memuat pertimbangan kelayakan lokasi dan kesiapan pengawasan) beserta berkas permohonan dan BAPL kepada Kepala Kantor Wilayah DJBC Kalimantan Bagian Timur melalui SKP dan/atau secara elektronik.\n7. Kepala Kantor Wilayah DJBC Kalimantan Bagian Timur atas nama Menteri Keuangan melakukan penelitian akhir dan menerbitkan Keputusan Menteri Keuangan mengenai Penetapan sebagai Kawasan Pabean dan/atau TPS (apabila disetujui) atau Surat Penolakan beserta alasannya (apabila ditolak) yang disampaikan kepada pemohon dengan tembusan kepada Kepala KPPBC TMP C Bontang.",
+        "jangka_waktu": "Paling lama 5 (lima) hari kerja pada KPPBC TMP C Bontang terhitung sejak permohonan diterima secara lengkap sampai dengan penerusan berkas permohonan, Berita Acara Pemeriksaan Lokasi, dan Rekomendasi Kepala KPPBC TMP C Bontang kepada Kepala Kantor Wilayah DJBC Kalimantan Bagian Timur.\nCatatan penetapan Kantor Wilayah: Penerbitan Keputusan Menteri Keuangan mengenai Penetapan sebagai Kawasan Pabean dan/atau TPS atau Surat Penolakan dilaksanakan oleh Kepala Kantor Wilayah DJBC Kalimantan Bagian Timur a.n. Menteri Keuangan paling lama 4 (empat) hari kerja sejak Naskah Dinas Penerusan dan Rekomendasi dari KPPBC diterima secara lengkap (dan secara keseluruhan paling lama 10 (sepuluh) hari kerja sesuai ketentuan PMK Nomor 109/PMK.04/2020).\nCatatan jam layanan: Penerimaan dokumen elektronik melalui SKP/CEISA tersedia 24 jam sehari / 7 hari seminggu; pelayanan tatap muka dilaksanakan pada hari kerja Senin s.d. Jumat pukul 07.30–17.00 WITA (kecuali layanan operasional/pemeriksaan tertentu sesuai ketentuan).",
+        "biaya": "Tidak dipungut biaya pelayanan. (Kewajiban pembayaran pungutan negara berupa Bea Masuk, Bea Keluar, Cukai, Pajak Dalam Rangka Impor, dan/atau sanksi administrasi berupa denda tetap berlaku sesuai ketentuan peraturan perundang-undangan).",
+        "produk": "1. Surat Penerusan Permohonan dan Rekomendasi Kepala KPPBC TMP C Bontang beserta Berita Acara Pemeriksaan Lokasi (BAPL) kepada Kepala Kantor Wilayah DJBC Kalimantan Bagian Timur (untuk penetapan Keputusan Menteri Keuangan mengenai Penetapan sebagai Kawasan Pabean dan/atau TPS atau Surat Penolakan oleh Kepala Kantor Wilayah DJBC Kalimantan Bagian Timur a.n. Menteri Keuangan); atau\n2. Surat Pengembalian/Pemberitahuan Kelengkapan Permohonan (dalam hal dokumen tidak lengkap).",
+        "pengaduan": "1. Secara langsung kepada Unit Kepatuhan Internal KPPBC TMP C Bontang atau melalui kotak saran dan pengaduan di Jl. Pelabuhan No. 1, Tanjung Laut Indah, Kecamatan Bontang Selatan, Kota Bontang, Kalimantan Timur 75321;\n2. Telepon / WhatsApp Layanan Pengaduan KPPBC TMP C Bontang: 0851-8851-3365 (Lapor Pak BC);\n3. Surat elektronik (email): kibcbontang@gmail.com;\n4. Aplikasi Pengaduan DJBC (SIPUMA): www.beacukai.go.id/pengaduan;\n5. Pusat Kontak Layanan Bravo Bea Cukai: 1500225 atau email pengaduan.beacukai@kemenkeu.go.id;\n6. Sistem Pengelolaan Pengaduan Pelayanan Publik Nasional (SP4N-LAPOR!): www.lapor.go.id;\n7. Whistleblowing System Kementerian Keuangan (WISE): wise.kemenkeu.go.id."
+      },
+      "manufacturing": {
+        "dasar_hukum": "1. Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan sebagaimana telah diubah dengan Undang-Undang Nomor 17 Tahun 2006.\n2. Peraturan Menteri Keuangan Nomor 109/PMK.04/2020 tentang Kawasan Pabean dan Tempat Penimbunan Sementara.\n3. Peraturan Direktur Jenderal Bea dan Cukai Nomor PER-10/BC/2020 tentang Petunjuk Pelaksanaan Penetapan Kawasan Pabean dan Tempat Penimbunan Sementara.",
+        "sarana": "1. Sarana-prasarana atau fasilitas yang mendukung proses pelayanan berjalan sesuai standar, antara lain: loket pelayanan, meja, kursi, lemari, komputer, printer, alat komunikasi, mesin fax, mesin fotokopi, dan fasilitas pendukung pemeriksaan lapangan.\n2. Sarana-prasarana Teknologi Informasi terkait pelayanan yang ada seperti CEISA dan ExCIS ataupun aplikasi mandiri lainnya.\n3. Sarana/prasarana bagi pelanggan pengguna jasa layanan seperti ruang tunggu pelayanan, toilet umum, halaman parkir, dan lain-lain.\n4. Sarana/prasarana bagi pengguna jasa layanan kelompok inklusif dan rentan seperti ruang tunggu prioritas, area parkir prioritas, toilet prioritas, alat bantu dengar, kursi roda, dan lain-lain.",
+        "kompetensi": "1. Pangkat/ Golongan Minimal II.A\n2. Memiliki pengetahuan terkait Kawasan Pabean dan Tempat Penimbunan Sementara (TPS)\n3. Memiliki kemampuan teknis terkait Kepabeanan dan Cukai serta pemeriksaan lapangan/lokasi\n4. Menguasai aplikasi CEISA/SKP atau aplikasi mandiri lainnya\n5. Memiliki sikap profesional, integritas, ketekunan, kecermatan, dan tanggung jawab",
+        "pengawasan": "1. Dilakukan pengawasan melekat secara berjenjang mulai dari atasan langsung hingga Pimpinan Unit Kerja terkait;\n2. Dilakukan sistem pengendalian internal pemerintah, pengawasan oleh unit Kepatuhan Internal, dan pengawasan fungsional oleh Inspektorat; dan\n3. Dilakukan secara berkelanjutan",
+        "jumlah_pelaksana": "Maksimal 6 (enam) orang pejabat/pegawai pada KPPBC TMP C Bontang",
+        "jaminan_pelayanan": "Pelayanan dilaksanakan secara profesional, transparan, dan akuntabel sesuai ketentuan peraturan perundang-undangan, Standar Operasional Prosedur (SOP), dan Norma Waktu yang telah ditetapkan, serta dijamin kepastian tindak lanjutnya apabila terjadi keterlambatan atau ketidaksesuaian pelayanan melalui mekanisme pengaduan resmi KPPBC TMP C Bontang.",
+        "jaminan_keamanan": "Pelayanan akan diberikan semaksimal mungkin kepada pihak yang meminta pelayanan sepanjang memenuhi persyaratan",
+        "evaluasi": "1. Nilai Kinerja Pegawai\n2. Survei Kepuasan Pengguna Layanan (SKPL)\n3. Sistem Pengaduan Masyarakat"
+      }
+    },
+    {
+      "no": 2,
+      "kode": "#02",
+      "nama": "Pelayanan Permohonan Perubahan Data Kawasan Pabean dan/atau TPS",
+      "kategori": "Kawasan Pabean dan TPS",
+      "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
+      "unit_short": "Seksi PKCDT",
+      "klaster_id": "perizinan",
+      "klaster_label": "Perizinan & Fasilitas",
+      "status_percepatan": "Sesuai SP Pusat DJBC",
+      "status_public": "Standar Pelayanan",
+      "status_code": "reguler",
+      "sla_short": "5 hari kerja",
+      "kanal": [
+        "Aplikasi SMILE",
+        "CEISA / SKP",
+        "ExCIS",
+        "Loket Pelayanan"
+      ],
+      "bebas_biaya": true,
+      "ada_pungutan_negara": true,
+      "komparasi": {
+        "waktu_djbc": "Paling lama 5 (lima) hari kerja pada KPPBC terhitung sejak permohonan perubahan data diterima secara lengkap sampai dengan penerusan Naskah Dinas Penyampaian Usulan Perubahan Data beserta BAPL kepada Kepala Kantor Wilayah (penetapan KMK Perubahan/Surat Penolakan oleh Kanwil paling lama 4 (empat) hari kerja sejak usulan diterima lengkap dan sesuai).",
+        "waktu_bontang": "Paling lama 5 (lima) hari kerja pada KPPBC TMP C Bontang terhitung sejak permohonan perubahan data diterima secara lengkap sampai dengan penerusan Naskah Dinas Penyampaian Usulan Perubahan Data Kawasan Pabean dan/atau TPS beserta dokumen pendukung dan/atau Berita Acara Pemeriksaan Lokasi kepada Kepala Kantor Wilayah DJBC Kalimantan Bagian Timur.",
+        "waktu_bontang_clean": "Paling lama 5 (lima) hari kerja pada KPPBC TMP C Bontang terhitung sejak permohonan perubahan data diterima secara lengkap sampai dengan penerusan Naskah Dinas Penyampaian Usulan Perubahan Data Kawasan Pabean dan/atau TPS beserta dokumen pendukung dan/atau Berita Acara Pemeriksaan Lokasi kepada Kepala Kantor Wilayah DJBC Kalimantan Bagian Timur.",
+        "sumber_kep": "KEP-117/BC/2025, PMK 109/PMK.04/2020 & PER-10/BC/2020",
+        "waktu_mulai": "Permohonan perubahan data diterima secara lengkap",
+        "waktu_selesai": "Naskah Dinas Penyampaian Usulan Perubahan Data Kawasan Pabean dan/atau TPS beserta BAPL kepada Kepala Kanwil DJBC Kaltim (untuk penetapan KMK Perubahan/Surat Penolakan); atau Surat Pengembalian/Pemberitahuan Kelengkapan",
+        "sumber_ekstraksi": "KEP-117/BC/2025, PMK 109/PMK.04/2020 & PER-10/BC/2020",
+        "catatan_crosscheck": "Penambahan layanan baru #02 selaras Lampiran I & Lampiran II (wajib pemeriksaan lapangan untuk perubahan batas/pintu/luas/daya tampung/tata ruang, tanpa referensi KPU)."
+      },
+      "service_delivery": {
+        "persyaratan": "1. Surat Permohonan/Pemberitahuan Perubahan Data Kawasan Pabean dan/atau Tempat Penimbunan Sementara (TPS) dari pengelola Kawasan Pabean atau pengusaha TPS yang memuat rincian data yang diubah.\n2. Dokumen pendukung yang berkaitan langsung dengan perubahan data yang diajukan, antara lain:\na. Perubahan identitas badan usaha/pengelola/pengusaha (nama perusahaan, alamat, NPWP, atau akta perubahan perusahaan);\nb. Perubahan susunan penanggung jawab/direksi perusahaan;\nc. Perubahan bukti status kepemilikan dan/atau penguasaan lokasi/lahan/bangunan;\nd. Perubahan batas-batas dan/atau pintu masuk/pintu keluar Kawasan Pabean beserta gambar denah lokasi terbaru;\ne. Perubahan ukuran luas, daya tampung, batas-batas tempat penimbunan, dan/atau tata ruang (layout) pada TPS beserta gambar denah/tata ruang terbaru; dan/atau\nf. Dokumen pendukung lain sesuai jenis perubahan data yang dimohonkan.\n3. Salinan Keputusan Menteri Keuangan mengenai Penetapan sebagai Kawasan Pabean dan/atau TPS yang masih berlaku (beserta perubahannya, apabila ada).\n4. Permohonan disampaikan secara elektronik melalui Sistem Komputer Pelayanan (SKP)/Portal Pengguna Jasa DJBC, atau secara tertulis (hardcopy) melalui loket pelayanan KPPBC TMP C Bontang/aplikasi SMILE apabila SKP mengalami gangguan.",
+        "prosedur": "1. Pemohon menyampaikan surat permohonan/pemberitahuan perubahan data Kawasan Pabean dan/atau TPS beserta dokumen pendukung secara elektronik melalui SKP/Portal Pengguna Jasa DJBC, atau secara tertulis (hardcopy) melalui loket pelayanan KPPBC TMP C Bontang/aplikasi SMILE apabila SKP mengalami gangguan.\n2. SKP atau petugas loket menerima berkas permohonan dan memeriksa kelengkapan dokumen:\na. Apabila dokumen dinyatakan lengkap dan sesuai, diberikan tanda terima permohonan kemudian diteruskan kepada Kepala KPPBC TMP C Bontang/Pejabat Bea dan Cukai yang ditunjuk.\nb. Apabila dokumen tidak lengkap atau tidak sesuai, permohonan dikembalikan kepada pemohon untuk dilengkapi.\n3. Pejabat Bea dan Cukai yang ditunjuk melakukan penelitian administrasi atas berkas permohonan dan dokumen pendukung perubahan data yang diajukan.\n4. Dalam hal perubahan data menyangkut batas-batas dan pintu keluar/masuk Kawasan Pabean, atau ukuran luas dan/atau daya tampung, serta batas-batas tempat penimbunan dan/atau tata ruang (layout) pada TPS, wajib dilakukan pemeriksaan lapangan:\na. Kepala KPPBC TMP C Bontang menerbitkan Surat Tugas Pemeriksaan Lokasi kepada Tim Pemeriksa Lokasi.\nb. Tim Pemeriksa Lokasi melaksanakan pemeriksaan lapangan dan menuangkan hasilnya ke dalam Berita Acara Pemeriksaan Lokasi (BAPL) yang ditandatangani oleh Tim Pemeriksa dan pemohon.\n5. Berdasarkan hasil penelitian administrasi dan/atau Berita Acara Pemeriksaan Lokasi, Kepala KPPBC TMP C Bontang menerbitkan Naskah Dinas Penyampaian Usulan Perubahan Data Kawasan Pabean dan/atau TPS (dilampiri berkas permohonan dan BAPL) kepada Kepala Kantor Wilayah DJBC Kalimantan Bagian Timur melalui SKP dan/atau secara elektronik.\n6. Kepala Kantor Wilayah DJBC Kalimantan Bagian Timur atas nama Menteri Keuangan meneliti usulan perubahan data dan menerbitkan Keputusan Menteri Keuangan mengenai Perubahan atas Keputusan Penetapan sebagai Kawasan Pabean dan/atau TPS (apabila disetujui) atau Surat Penolakan beserta alasannya (apabila ditolak) yang disampaikan kepada pemohon dengan tembusan kepada Kepala KPPBC TMP C Bontang.",
+        "jangka_waktu": "Paling lama 5 (lima) hari kerja pada KPPBC TMP C Bontang terhitung sejak permohonan perubahan data diterima secara lengkap sampai dengan penerusan Naskah Dinas Penyampaian Usulan Perubahan Data Kawasan Pabean dan/atau TPS beserta dokumen pendukung dan/atau Berita Acara Pemeriksaan Lokasi kepada Kepala Kantor Wilayah DJBC Kalimantan Bagian Timur.\nCatatan penetapan Kantor Wilayah: Penerbitan Keputusan Menteri Keuangan mengenai Perubahan atas Keputusan Penetapan sebagai Kawasan Pabean dan/atau TPS atau Surat Penolakan dilaksanakan oleh Kepala Kantor Wilayah DJBC Kalimantan Bagian Timur a.n. Menteri Keuangan paling lama 4 (empat) hari kerja sejak Naskah Dinas Penyampaian Usulan Perubahan Data dari KPPBC diterima secara lengkap dan sesuai.\nCatatan jam layanan: Penerimaan dokumen elektronik melalui SKP/CEISA tersedia 24 jam sehari / 7 hari seminggu; pelayanan tatap muka dilaksanakan pada hari kerja Senin s.d. Jumat pukul 07.30–17.00 WITA (kecuali layanan operasional/pemeriksaan tertentu sesuai ketentuan).",
+        "biaya": "Tidak dipungut biaya pelayanan. (Kewajiban pembayaran pungutan negara berupa Bea Masuk, Bea Keluar, Cukai, Pajak Dalam Rangka Impor, dan/atau sanksi administrasi berupa denda tetap berlaku sesuai ketentuan peraturan perundang-undangan).",
+        "produk": "1. Naskah Dinas Penyampaian Usulan Perubahan Data Kawasan Pabean dan/atau TPS Kepala KPPBC TMP C Bontang beserta Berita Acara Pemeriksaan Lokasi (apabila dilakukan pemeriksaan lapangan) kepada Kepala Kantor Wilayah DJBC Kalimantan Bagian Timur (untuk penetapan Keputusan Menteri Keuangan mengenai Perubahan atas Keputusan Penetapan sebagai Kawasan Pabean dan/atau TPS atau Surat Penolakan oleh Kepala Kantor Wilayah DJBC Kalimantan Bagian Timur a.n. Menteri Keuangan); atau\n2. Surat Pengembalian/Pemberitahuan Kelengkapan Permohonan (dalam hal dokumen tidak lengkap).",
+        "pengaduan": "1. Secara langsung kepada Unit Kepatuhan Internal KPPBC TMP C Bontang atau melalui kotak saran dan pengaduan di Jl. Pelabuhan No. 1, Tanjung Laut Indah, Kecamatan Bontang Selatan, Kota Bontang, Kalimantan Timur 75321;\n2. Telepon / WhatsApp Layanan Pengaduan KPPBC TMP C Bontang: 0851-8851-3365 (Lapor Pak BC);\n3. Surat elektronik (email): kibcbontang@gmail.com;\n4. Aplikasi Pengaduan DJBC (SIPUMA): www.beacukai.go.id/pengaduan;\n5. Pusat Kontak Layanan Bravo Bea Cukai: 1500225 atau email pengaduan.beacukai@kemenkeu.go.id;\n6. Sistem Pengelolaan Pengaduan Pelayanan Publik Nasional (SP4N-LAPOR!): www.lapor.go.id;\n7. Whistleblowing System Kementerian Keuangan (WISE): wise.kemenkeu.go.id."
+      },
+      "manufacturing": {
+        "dasar_hukum": "1. Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan sebagaimana telah diubah dengan Undang-Undang Nomor 17 Tahun 2006.\n2. Peraturan Menteri Keuangan Nomor 109/PMK.04/2020 tentang Kawasan Pabean dan Tempat Penimbunan Sementara.\n3. Peraturan Direktur Jenderal Bea dan Cukai Nomor PER-10/BC/2020 tentang Petunjuk Pelaksanaan Penetapan Kawasan Pabean dan Tempat Penimbunan Sementara.",
+        "sarana": "1. Sarana-prasarana atau fasilitas yang mendukung proses pelayanan berjalan sesuai standar, antara lain: loket pelayanan, meja, kursi, lemari, komputer, printer, alat komunikasi, mesin fax, mesin fotokopi, dan fasilitas pendukung pemeriksaan lapangan.\n2. Sarana-prasarana Teknologi Informasi terkait pelayanan yang ada seperti CEISA dan ExCIS ataupun aplikasi mandiri lainnya.\n3. Sarana/prasarana bagi pelanggan pengguna jasa layanan seperti ruang tunggu pelayanan, toilet umum, halaman parkir, dan lain-lain.\n4. Sarana/prasarana bagi pengguna jasa layanan kelompok inklusif dan rentan seperti ruang tunggu prioritas, area parkir prioritas, toilet prioritas, alat bantu dengar, kursi roda, dan lain-lain.",
+        "kompetensi": "1. Pangkat/ Golongan Minimal II.A\n2. Memiliki pengetahuan terkait Kawasan Pabean dan Tempat Penimbunan Sementara (TPS)\n3. Memiliki kemampuan teknis terkait Kepabeanan dan Cukai serta pemeriksaan lapangan/lokasi\n4. Menguasai aplikasi CEISA/SKP atau aplikasi mandiri lainnya\n5. Memiliki sikap profesional, integritas, ketekunan, kecermatan, dan tanggung jawab",
+        "pengawasan": "1. Dilakukan pengawasan melekat secara berjenjang mulai dari atasan langsung hingga Pimpinan Unit Kerja terkait;\n2. Dilakukan sistem pengendalian internal pemerintah, pengawasan oleh unit Kepatuhan Internal, dan pengawasan fungsional oleh Inspektorat; dan\n3. Dilakukan secara berkelanjutan",
+        "jumlah_pelaksana": "Maksimal 6 (enam) orang pejabat/pegawai pada KPPBC TMP C Bontang",
+        "jaminan_pelayanan": "Pelayanan dilaksanakan secara profesional, transparan, dan akuntabel sesuai ketentuan peraturan perundang-undangan, Standar Operasional Prosedur (SOP), dan Norma Waktu yang telah ditetapkan, serta dijamin kepastian tindak lanjutnya apabila terjadi keterlambatan atau ketidaksesuaian pelayanan melalui mekanisme pengaduan resmi KPPBC TMP C Bontang.",
+        "jaminan_keamanan": "Pelayanan akan diberikan semaksimal mungkin kepada pihak yang meminta pelayanan sepanjang memenuhi persyaratan",
+        "evaluasi": "1. Nilai Kinerja Pegawai\n2. Survei Kepuasan Pengguna Layanan (SKPL)\n3. Sistem Pengaduan Masyarakat"
+      }
+    },
+    {
+      "no": 3,
+      "kode": "#03",
       "nama": "Pelayanan Permohonan Pembongkaran Barang Impor di Tempat Lain selain Kawasan Pabean",
       "kategori": "Pembongkaran dan Penimbunan",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -259,8 +361,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 2,
-      "kode": "#02",
+      "no": 4,
+      "kode": "#04",
       "nama": "Pelayanan Permohonan Penimbunan Barang Impor di Tempat Lain Yang Diperlakukan Sama Dengan Tempat Penimbunan Sementara (TPS)",
       "kategori": "Pembongkaran dan Penimbunan",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -309,8 +411,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 3,
-      "kode": "#03",
+      "no": 5,
+      "kode": "#05",
       "nama": "Pelayanan Permohonan Izin Impor Sementara",
       "kategori": "Impor Sementara",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -358,8 +460,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 4,
-      "kode": "#04",
+      "no": 6,
+      "kode": "#06",
       "nama": "Pelayanan Pemberian Izin Perpanjangan Waktu Impor Sementara",
       "kategori": "Impor Sementara",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -407,8 +509,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 5,
-      "kode": "#05",
+      "no": 7,
+      "kode": "#07",
       "nama": "Pelayanan Pengeluaran Peti Kemas Kosong (Empty Container)",
       "kategori": "Impor Sementara",
       "unit": "Seksi Perbendaharaan",
@@ -456,8 +558,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 6,
-      "kode": "#06",
+      "no": 8,
+      "kode": "#08",
       "nama": "Pelayanan Pengeluaran Barang Impor dari Kawasan Pabean Untuk Ditimbun Di Tempat Penimbunan Berikat (BC 2.3)",
       "kategori": "Pengelolaan Fasilitas Penangguhan (TPB)",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -504,8 +606,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 7,
-      "kode": "#07",
+      "no": 9,
+      "kode": "#09",
       "nama": "Pemasukan Barang Dari Tempat Lain Dalam Daerah Pabean Ke TPB (BC 4.0)",
       "kategori": "Pengelolaan Fasilitas Penangguhan (TPB)",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -552,8 +654,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 8,
-      "kode": "#08",
+      "no": 10,
+      "kode": "#10",
       "nama": "Pelayanan Pemasukan Barang Dari Tempat Penimbunan Berikat Lainnya Ke Tempat Penimbunan Berikat (BC 2.7 Masuk)",
       "kategori": "Pengelolaan Fasilitas Penangguhan (TPB)",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -600,8 +702,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 9,
-      "kode": "#09",
+      "no": 11,
+      "kode": "#11",
       "nama": "Pelayanan Pengeluaran Barang dari Tempat Penimbunan Berikat ke Tempat Penimbunan Berikat Lainnya dengan Menggunakan Sistem Pertukaran Data Elektronik (BC 2.7 Keluar)",
       "kategori": "Pengelolaan Fasilitas Penangguhan (TPB)",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -648,8 +750,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 10,
-      "kode": "#10",
+      "no": 12,
+      "kode": "#12",
       "nama": "Pelayanan Pengeluaran Barang dari TPB selain PLB ke TLDDP (BC 2.5)",
       "kategori": "Pengelolaan Fasilitas Penangguhan (TPB)",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -696,8 +798,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 11,
-      "kode": "#11",
+      "no": 13,
+      "kode": "#13",
       "nama": "Pengeluaran Barang Asal Tempat Lain Dalam Daerah Pabean Dari TPB Ke Tempat Lain Dalam Daerah Pabean (BC 4.1)",
       "kategori": "Pengelolaan Fasilitas Penangguhan (TPB)",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -744,8 +846,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 12,
-      "kode": "#12",
+      "no": 14,
+      "kode": "#14",
       "nama": "Perubahan Data Pemberitahuan Pabean TPB selain PLB",
       "kategori": "Pengelolaan Fasilitas Penangguhan (TPB)",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -792,8 +894,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 13,
-      "kode": "#13",
+      "no": 15,
+      "kode": "#15",
       "nama": "Pembetulan Data Pemberitahuan Pabean TPB selain PLB",
       "kategori": "Pengelolaan Fasilitas Penangguhan (TPB)",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -840,8 +942,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 14,
-      "kode": "#14",
+      "no": 16,
+      "kode": "#16",
       "nama": "Pelayanan Pembatalan Dokumen Pemberitahuan Pabean TPB selain PLB",
       "kategori": "Pengelolaan Fasilitas Penangguhan (TPB)",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -888,8 +990,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 15,
-      "kode": "#15",
+      "no": 17,
+      "kode": "#17",
       "nama": "Pelayanan Penyerahan dan Penatausahaan Pemberitahuan RKSP untuk Sarana Pengangkut melalui Laut dan Udara Melalui Sistem PDE",
       "kategori": "Pemberitahuan Pengangkutan",
       "unit": "Seksi Perbendaharaan",
@@ -936,8 +1038,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 16,
-      "kode": "#16",
+      "no": 18,
+      "kode": "#18",
       "nama": "Pelayanan Perbaikan RKSP (tanpa Persetujuan Kepala Kantor)",
       "kategori": "Pemberitahuan Pengangkutan",
       "unit": "Seksi Perbendaharaan",
@@ -984,8 +1086,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 17,
-      "kode": "#17",
+      "no": 19,
+      "kode": "#19",
       "nama": "Pelayanan Pembatalan RKSP",
       "kategori": "Pemberitahuan Pengangkutan",
       "unit": "Seksi Perbendaharaan",
@@ -1032,8 +1134,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 18,
-      "kode": "#18",
+      "no": 20,
+      "kode": "#20",
       "nama": "Pelayanan Penyerahan dan Penatausahaan Pemberitahuan Inward Manifest untuk Sarana Pengangkut melalui Laut dan Udara oleh Operator Sarana Pengangkut melalui Sistem PDE",
       "kategori": "Pemberitahuan Pengangkutan",
       "unit": "Seksi Perbendaharaan",
@@ -1080,8 +1182,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 19,
-      "kode": "#19",
+      "no": 21,
+      "kode": "#21",
       "nama": "Pelayanan Perbaikan Inward Manifest (tanpa Persetujuan Kepala Kantor)",
       "kategori": "Pemberitahuan Pengangkutan",
       "unit": "Seksi Perbendaharaan",
@@ -1128,8 +1230,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 20,
-      "kode": "#20",
+      "no": 22,
+      "kode": "#22",
       "nama": "Pelayanan Pembatalan Inward Manifest",
       "kategori": "Pemberitahuan Pengangkutan",
       "unit": "Seksi Perbendaharaan",
@@ -1176,8 +1278,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 21,
-      "kode": "#21",
+      "no": 23,
+      "kode": "#23",
       "nama": "Pelayanan Perbaikan RKSP, Inward Manifest, dan Outward Manifest dengan Persetujuan Kepala Kantor",
       "kategori": "Pemberitahuan Pengangkutan",
       "unit": "Seksi Perbendaharaan",
@@ -1225,8 +1327,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 22,
-      "kode": "#22",
+      "no": 24,
+      "kode": "#24",
       "nama": "Pelayanan Penyelesaian Barang Impor Untuk Dipakai (Jalur Hijau)",
       "kategori": "Pemberitahuan Pabean Impor",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -1273,8 +1375,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 23,
-      "kode": "#23",
+      "no": 25,
+      "kode": "#25",
       "nama": "Pelayanan Penyelesaian Barang Impor Untuk Dipakai (Jalur Merah)",
       "kategori": "Pemberitahuan Pabean Impor",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -1321,8 +1423,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 24,
-      "kode": "#24",
+      "no": 26,
+      "kode": "#26",
       "nama": "Pemeriksaan Fisik Barang Impor Curah",
       "kategori": "Pemberitahuan Pabean Impor",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -1370,8 +1472,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 25,
-      "kode": "#25",
+      "no": 27,
+      "kode": "#27",
       "nama": "Perubahan Data PIB Setelah Mendapatkan Nomor Pendaftaran",
       "kategori": "Pemberitahuan Pabean Impor",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -1419,8 +1521,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 26,
-      "kode": "#26",
+      "no": 28,
+      "kode": "#28",
       "nama": "Pembatalan PIB Setelah Mendapatkan Nomor Pendaftaran",
       "kategori": "Pemberitahuan Pabean Impor",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -1468,8 +1570,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 27,
-      "kode": "#27",
+      "no": 29,
+      "kode": "#29",
       "nama": "Pelayanan izin/persetujuan impor kembali (reimpor)",
       "kategori": "Pemberitahuan Pabean Impor",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -1517,8 +1619,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 28,
-      "kode": "#28",
+      "no": 30,
+      "kode": "#30",
       "nama": "Pelayanan Pendaftaran International Mobile Equipment Identity (IMEI) Barang Penumpang dan Awak Sarana Pengangkut",
       "kategori": "Barang Kiriman dan Barang Pribadi Penumpang & ASP",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -1567,8 +1669,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 29,
-      "kode": "#29",
+      "no": 31,
+      "kode": "#31",
       "nama": "Pelayanan Permohonan Izin Muat Barang Ekspor Di Luar Kawasan Pabean",
       "kategori": "Pemuatan, Pemasukan, dan Pengeluaran Barang Ekspor",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -1615,8 +1717,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 30,
-      "kode": "#30",
+      "no": 32,
+      "kode": "#32",
       "nama": "Pelayanan Pemuatan Barang dan Pemeriksaan Fisik untuk Ekspor Kelapa Sawit, Crude Palm Oil (CPO), dan Produk Turunannya dalam Bentuk Curah Sebelum Pengajuan Pemberitahuan Ekspor Barang (PEB)",
       "kategori": "Pemuatan, Pemasukan, dan Pengeluaran Barang Ekspor",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -1664,8 +1766,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 31,
-      "kode": "#31",
+      "no": 33,
+      "kode": "#33",
       "nama": "Pelayanan Pemuatan Barang Ekspor Curah Selain CPO dan Turunannya",
       "kategori": "Pemuatan, Pemasukan, dan Pengeluaran Barang Ekspor",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -1713,8 +1815,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 32,
-      "kode": "#32",
+      "no": 34,
+      "kode": "#34",
       "nama": "Penyelesaian dokumen PEB yang tidak dilakukan pemeriksaan fisik",
       "kategori": "Pemberitahuan Pabean Ekspor",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -1761,8 +1863,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 33,
-      "kode": "#33",
+      "no": 35,
+      "kode": "#35",
       "nama": "Penyelesaian dokumen PEB yang dilakukan pemeriksaan fisik",
       "kategori": "Pemberitahuan Pabean Ekspor",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -1809,8 +1911,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 34,
-      "kode": "#34",
+      "no": 36,
+      "kode": "#36",
       "nama": "Pelayanan Pembetulan Pemberitahuan Ekspor Barang (PEB)",
       "kategori": "Pemberitahuan Pabean Ekspor",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -1857,8 +1959,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 35,
-      "kode": "#35",
+      "no": 37,
+      "kode": "#37",
       "nama": "Pelayanan Pembatalan Pemberitahuan Ekspor Barang (PEB)",
       "kategori": "Pemberitahuan Pabean Ekspor",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -1905,8 +2007,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 36,
-      "kode": "#36",
+      "no": 38,
+      "kode": "#38",
       "nama": "Pelayanan Permohonan Izin Mengekspor Kembali Barang Impor Sementara",
       "kategori": "Pemberitahuan Pabean Ekspor",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -1953,8 +2055,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 37,
-      "kode": "#37",
+      "no": 39,
+      "kode": "#39",
       "nama": "Pelayanan Pemberitahuan Outward Manifest",
       "kategori": "Pemberitahuan Pengangkutan",
       "unit": "Seksi Perbendaharaan",
@@ -2002,8 +2104,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 38,
-      "kode": "#38",
+      "no": 40,
+      "kode": "#40",
       "nama": "Pelayanan Pembatalan Outward Manifest",
       "kategori": "Pemberitahuan Pengangkutan",
       "unit": "Seksi Perbendaharaan",
@@ -2051,8 +2153,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 39,
-      "kode": "#39",
+      "no": 41,
+      "kode": "#41",
       "nama": "Permohonan Pemeriksaan Lokasi dalam rangka Permohonan Nomor Pokok Pengusaha Barang Kena Cukai",
       "kategori": "Perizinan Pengusaha Barang Kena Cukai",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -2099,8 +2201,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 40,
-      "kode": "#40",
+      "no": 42,
+      "kode": "#42",
       "nama": "Permohonan Nomor Pokok Pengusaha Barang Kena Cukai (NPPBKC)",
       "kategori": "Perizinan Pengusaha Barang Kena Cukai",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -2147,8 +2249,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 41,
-      "kode": "#41",
+      "no": 43,
+      "kode": "#43",
       "nama": "Perubahan Nomor Pokok Pengusaha Barang Kena Cukai (NPPBKC)",
       "kategori": "Perizinan Pengusaha Barang Kena Cukai",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -2195,8 +2297,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 42,
-      "kode": "#42",
+      "no": 44,
+      "kode": "#44",
       "nama": "Perpanjangan Nomor Pokok Pengusaha Barang Kena Cukai (NPPBKC) Penyalur atau Tempat Penjualan Eceran",
       "kategori": "Perizinan Pengusaha Barang Kena Cukai",
       "unit": "Seksi Pelayanan Kepabeanan dan Cukai dan Dukungan Teknis",
@@ -2243,8 +2345,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 43,
-      "kode": "#43",
+      "no": 45,
+      "kode": "#45",
       "nama": "Pelayanan Permohonan Penggunaan Jaminan Tunai Dalam rangka Kegiatan Kepabeanan dan Cukai",
       "kategori": "Pengelolaan Jaminan",
       "unit": "Seksi Perbendaharaan",
@@ -2291,8 +2393,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 44,
-      "kode": "#44",
+      "no": 46,
+      "kode": "#46",
       "nama": "Pelayanan Permohonan Penggunaan Jaminan Bank, Jaminan Perusahaan Asuransi, Jaminan dari Lembaga Pembiayaan Ekspor Indonesia, dan Jaminan dari Lembaga Penjamin Dalam rangka Kegiatan Kepabeanan dan Cukai",
       "kategori": "Pengelolaan Jaminan",
       "unit": "Seksi Perbendaharaan",
@@ -2339,8 +2441,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 45,
-      "kode": "#45",
+      "no": 47,
+      "kode": "#47",
       "nama": "Pelayanan Permohonan Penggunaan Jaminan Aset Berwujud",
       "kategori": "Pengelolaan Jaminan",
       "unit": "Seksi Perbendaharaan",
@@ -2387,8 +2489,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 46,
-      "kode": "#46",
+      "no": 48,
+      "kode": "#48",
       "nama": "Pelayanan Izin Penggunaan Jaminan Tertulis",
       "kategori": "Pengelolaan Jaminan",
       "unit": "Seksi Perbendaharaan",
@@ -2435,8 +2537,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 47,
-      "kode": "#47",
+      "no": 49,
+      "kode": "#49",
       "nama": "Pelayanan Penyesuaian Jaminan",
       "kategori": "Pengelolaan Jaminan",
       "unit": "Seksi Perbendaharaan",
@@ -2483,8 +2585,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 48,
-      "kode": "#48",
+      "no": 50,
+      "kode": "#50",
       "nama": "Pelayanan Penggantian Jaminan",
       "kategori": "Pengelolaan Jaminan",
       "unit": "Seksi Perbendaharaan",
@@ -2531,8 +2633,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 49,
-      "kode": "#49",
+      "no": 51,
+      "kode": "#51",
       "nama": "Pelayanan Pengembalian Jaminan",
       "kategori": "Pengelolaan Jaminan",
       "unit": "Seksi Perbendaharaan",
@@ -2579,8 +2681,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 50,
-      "kode": "#50",
+      "no": 52,
+      "kode": "#52",
       "nama": "Pelayanan Penundaan atau Pengangsuran Utang di Bidang Kepabeanan dan Cukai",
       "kategori": "Pengelolaan Piutang",
       "unit": "Seksi Perbendaharaan",
@@ -2627,8 +2729,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 51,
-      "kode": "#51",
+      "no": 53,
+      "kode": "#53",
       "nama": "Pelayanan Penerbitan dan Perubahan Billing Tagihan",
       "kategori": "Pengelolaan Tagihan",
       "unit": "Seksi Perbendaharaan",
@@ -2675,8 +2777,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 52,
-      "kode": "#52",
+      "no": 54,
+      "kode": "#54",
       "nama": "Pelayanan Pengembalian (Restitusi) atas Penerimaan Negara di Bidang Kepabeanan dan Cukai",
       "kategori": "Pengelolaan Tagihan",
       "unit": "Seksi Perbendaharaan",
@@ -2723,8 +2825,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 53,
-      "kode": "#53",
+      "no": 55,
+      "kode": "#55",
       "nama": "Analyzing Point Impor",
       "kategori": "Pemberitahuan Pabean Impor",
       "unit": "Seksi Penindakan dan Penyidikan",
@@ -2773,8 +2875,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 54,
-      "kode": "#54",
+      "no": 56,
+      "kode": "#56",
       "nama": "Analyzing Point Ekspor",
       "kategori": "Pemberitahuan Pabean Ekspor",
       "unit": "Seksi Penindakan dan Penyidikan",
@@ -2823,8 +2925,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 55,
-      "kode": "#55",
+      "no": 57,
+      "kode": "#57",
       "nama": "Pemberian Pelayanan Informasi (Desk Information) pada Kantor Bea Cukai",
       "kategori": "Layanan Informasi",
       "unit": "Seksi Kepatuhan Internal dan Penyuluhan",
@@ -2872,8 +2974,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 56,
-      "kode": "#56",
+      "no": 58,
+      "kode": "#58",
       "nama": "Pemberian Pelayanan Informasi melalui Email Kantor Bea Cukai",
       "kategori": "Layanan Informasi",
       "unit": "Seksi Kepatuhan Internal dan Penyuluhan",
@@ -2922,8 +3024,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 57,
-      "kode": "#57",
+      "no": 59,
+      "kode": "#59",
       "nama": "Pemberian Pelayanan Informasi melalui Web Chat dan Media Sosial Kantor Bea Cukai",
       "kategori": "Layanan Informasi",
       "unit": "Seksi Kepatuhan Internal dan Penyuluhan",
@@ -2972,8 +3074,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 58,
-      "kode": "#58",
+      "no": 60,
+      "kode": "#60",
       "nama": "Layanan Permohonan Informasi Publik PPID Pada Kantor Bea Cukai (PPID Tingkat II dan PPID Tingkat III)",
       "kategori": "Layanan Informasi",
       "unit": "Seksi Kepatuhan Internal dan Penyuluhan",
@@ -3021,8 +3123,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 59,
-      "kode": "#59",
+      "no": 61,
+      "kode": "#61",
       "nama": "Kegiatan Penyuluhan atas permohonan pengguna jasa",
       "kategori": "Penyuluhan",
       "unit": "Seksi Kepatuhan Internal dan Penyuluhan",
@@ -3070,8 +3172,8 @@ window.SP_DATA = {
       }
     },
     {
-      "no": 60,
-      "kode": "#60",
+      "no": 62,
+      "kode": "#62",
       "nama": "Penanganan Informasi Pengaduan Masyarakat melalui Aplikasi SIPUMA",
       "kategori": "Layanan Pengaduan",
       "unit": "Seksi Kepatuhan Internal dan Penyuluhan",
